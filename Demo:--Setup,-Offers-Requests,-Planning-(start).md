@@ -23,6 +23,10 @@ Facets allow user configuration of categorization of agents and resource specifi
 Agents are people and organizations (and ecological agents if needed).  In the future, agents can be related to each other through user-defined roles, but for now we just support organizational roles in the network.
 ![cfn-agents-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/3f3ef505-e3fe-4677-baf4-298ac4a5055d)
 
+Agents are also displayed on a map, along with their offers and facet values.  They can be searched and filtered.
+![cfn-map-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/67d5df5c-ad1e-4df2-84b1-bb50d42968af)
+
+
 
 ### Enter and Display Resource Specifications
 
