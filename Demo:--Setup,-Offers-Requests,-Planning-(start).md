@@ -23,7 +23,7 @@ Agents are also displayed on a map, along with their offers and user-defined att
 
 ### Enter and Display Resource Specifications
 
-Resource Specifications are the types of resources of interest to the network.
+Resource Specifications are the types of resources of interest to the network.  CFN needs the different types of fiber at their stage of the supply chain, the services performed by the mills, the the types of yarn produced, and the currency used for payments.  Networks that manage manufacturing operations might want more detail, such as skills needed and equipment used in production.
 ![cfn-res-spec-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/f86b2f8c-8dc1-4834-a5d5-73fd28e6c15d)
 
 ## Offers and Requests
