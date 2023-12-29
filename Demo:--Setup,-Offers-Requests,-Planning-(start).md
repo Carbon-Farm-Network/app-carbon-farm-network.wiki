@@ -4,7 +4,7 @@ This first demo (December 2023) includes network setup, offers and requests, and
 
 Work to do from this point (a rough list):
 * Complete the planning function, including saving the plan, add/edit/delete individual commitments on the plan, supply-driven vs demand-driven capability, flagging of shortages, and other features to be discovered in use
-* Complete user-maintainable recipes
+* Complete user-maintainable recipes (sets of instructions for producing Resources to match Resource Specifications, including the required input Resources and flow of Processes).
 * Record actual economic events against the plan, which will allow plan vs actual comparisons and reporting.
 * Record economic events outside the production plan, such as fee and donation events.
 * Network accounting, reporting, inventory
@@ -48,7 +48,7 @@ A network can have more than one plan defined, which appear on a list.  CFN will
 A plan starts from the offers and requests, which are displayed initially.  Offers can be considered the potential inputs to a plan, requests are the potential plan outputs from the network supply chain.
 ![cfn-plan-before](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/96195a2a-7232-45fe-95a9-de26166a9cce)
 
-Requests can be used to create the initial demand for the plan, on the Satisfy Requests column. Or the initial demand can be created from scratch by adding items that the plan should create.  Since CFN wants to completely satisfy the designer's needs in one seasonal plan, they will start by creating the Satisfy Requests column automatically from the requests.
+Requests can be used to create the initial demand for the plan, on the Satisfy Requests column. (To satisfy a Request means to turn it into a plan to provide the requested Resources.) Or the initial demand can be created from scratch by adding items that the plan should create.  Since CFN wants to completely satisfy the designer's needs in one seasonal plan, they will start by creating the Satisfy Requests column automatically from the requests.
 
 The recipes are applied to the requests to be satisfied, to create the initial seasonal plan, which is spread horizontally on the page.  Each column is a stage in the supply chain network. Each column shows the inputs and the outputs of the processes performed at that stage.  The outputs of one stage feed the inputs of the next stage.
 
@@ -57,7 +57,7 @@ The recipes are applied to the requests to be satisfied, to create the initial s
 Scrolling to the right....
 ![cfn-plan-right](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/2e781357-d7c3-416c-9d27-51c6cf426440)
 
-The recipes (earlier called bills of materials and routings) are used to create this plan, using algorithms that have developed over the decades since computers were first used in planning for manufacturing and supply chains - actually, one of the first uses for computers that couldn't be practically done manually.  In this case, the algorithm is "demand driven", meaning the recipes are applied backwards from the "independent demand" on the Satisfy Requests column.  
+The recipes are used to create this plan, using algorithms that have developed over the decades since computers were first used in planning for manufacturing and supply chains - actually, one of the first uses for computers that couldn't be practically done manually. (In those earlier systems, recipes were called bills of material and routings.) In this case, the algorithm is "demand driven", meaning the recipes are applied backwards from the "independent demand" on the Satisfy Requests column.  
 
 Briefly, the inputs for each column are used to search for the next column of recipes, by matching the input resource specifications to recipe outputs.  This continues recursively until no more recipes are found.  The quantities and formulas in the recipes are used to calculate the sets of inputs and outputs in each column.  If only one agent is offering a resource specification, it is included in the input or output.  If there is an "exchange recipe" defined, and a matching offer can be found, the cost is calculated and included in the plan.
 
