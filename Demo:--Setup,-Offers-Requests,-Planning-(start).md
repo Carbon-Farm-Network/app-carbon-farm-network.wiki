@@ -29,9 +29,9 @@ Resource Specifications are the types of resources of interest to the network.  
 ## Offers and Requests
 
 For the Carbon Farm Network, as a supply chain network, the offers will be from the farms, processing mills, and transporters, who offer inputs to the network.
-![cfn-offers-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/032d82a8-0385-43ba-92a3-b
+![cfn-offers-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/032d82a8-0385-43ba-92a3-b9851a0308c5)
 ![cfn-offer-modal](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/66aa57ce-f386-40a3-8c6c-658a9f34c96e)
-9851a0308c5)
+
 
 Requests will be from the designers who make up the purchasing cooperative in the network, usually yarn which they will use to produce their designs.
 ![cfn-requests-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/c99c1e17-7c52-40e2-9f31-044d9997b87a)
