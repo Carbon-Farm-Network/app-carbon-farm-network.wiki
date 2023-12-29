@@ -16,11 +16,10 @@ Work to do from this point (a rough list):
 
 Agents are people and organizations (and ecological agents if needed).  In the future, agents can be related to each other through user-defined roles, but for now we just support organizational roles in the network.
 ![cfn-agents-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/c5aea551-cce0-43e4-b592-151685db9e8c)
-![cfn-agent-modal](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/4c21d597-a2bd-4e14-a497-9b1e036a7da6)
-
 
 Agents are also displayed on a map, along with their offers and user-defined attributes of interest (such as Carbon Beneficial Certified).  They can be searched and filtered.
-![cfn-map-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/67d5df5c-ad1e-4df2-84b1-bb50d42968af)
+![cfn-map-demo](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/f7c7b37a-79e3-43ba-bae3-037298b24129)
+
 
 ### Enter and Display Resource Specifications
 
