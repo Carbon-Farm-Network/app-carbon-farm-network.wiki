@@ -57,18 +57,33 @@ The recipes are applied to the requests to be satisfied, to create the initial s
 Scrolling to the right....
 ![cfn-plan-right](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/2e781357-d7c3-416c-9d27-51c6cf426440)
 
+#### Recipes
+
 The recipes are used to create this plan, using algorithms that have developed over the decades since computers were first used in planning for manufacturing and supply chains - actually, one of the first uses for computers that couldn't be practically done manually. (In those earlier systems, recipes were called bills of material and routings.) In this case, the algorithm is "demand driven", meaning the recipes are applied backwards from the "independent demand" on the Satisfy Requests column.  
 
 Briefly, the inputs for each column are used to search for the next column of recipes, by matching the input resource specifications to recipe outputs.  This continues recursively until no more recipes are found.  The quantities and formulas in the recipes are used to calculate the sets of inputs and outputs in each column.  If only one agent is offering a resource specification, it is included in the input or output.  If there is an "exchange recipe" defined, the cost is calculated from the matching offer if one exists, or from the recipe, and included in the plan.
 
-Once the initial plan is displayed, the user can make adjustments to the Satisfy Requests column (add/edit/delete), and the adjustments will ripple backwards, using the same recipes and algorithms.
+Looking at the detail of one planned process (the scouring process below), we can see that 75 pounds of White Alpaca Dirty fiber is the input to the process.  Carbon Farm Network appears as the from and to agent because they own the fiber through the supply chain. Cleaned fiber, White Alpaca Clean is one output.  It is 60 pounds because the recipe knows that scouring white alpaca fiber reduces the weight by 20%. A Scouring Service commitment is also output from this process, so that the service can be paid for. Scouring is billed in pounds, and the recipe knows to use the input pounds.  The cost is calculated from a separate recipe for the exchange.
 
-Once the initial plan is saved, further adjustments (add/edit/delete of any input or output) can be made to tweak the plan.  This is frequently the case for CFN, and it take some weeks to finalize the season's plan.  The development team will want to work closely with the CFN to iterate the planning software (and then the rest of the software) during the season.
+![cfn-plan-detail](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/559660ad-9d0f-4d6d-a471-f3316fa12112)
+
+A note on the "actions" of consume, produce, deliver service.  When the fiber is consumed, it is taken out of inventory.  The cleaned fiber is produced, so it is now in inventory.  Since services are not inventoried, the Scouring Service does not affect any actual resources. On the process detail below, you see "actions" of pickup and dropoff.  They do not affect the owned inventory, but do affect the onhand inventory, since the location was changed. The pickup and dropoff actions also imply that the same resource is input and output. The shipping recipe indicates that the quantity for the delivered service is the sum of the quantities of the fiber dropped off.
+
+![cfn-plan-detail2](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/ddc4bbc1-d127-427a-9a21-21bca8fb7629)
+
+#### Tweaking the plan
+
+Once the initial plan is displayed, the user can make adjustments to the Satisfy Requests column (add/edit/delete), and the adjustments will ripple backwards through the whole plan, using the same recipes and algorithms.
+
+Once the initial plan is saved, further individual adjustments (add/edit/delete of any input or output) can be made to tweak the plan.  This is frequently the case for CFN, as it take some weeks to finalize the season's plan.  The development team will want to work closely with the CFN to iterate the planning software (and then the rest of the software) during the season.
+
+#### Finishing the plan code
 
 Further feature additions we know about include:
 * Some "supply driven" logic to apply the offers to the plan, especially for situations where the CFN might want to purchase more fiber from farms to keep as inventory for other opportunities (different networks use different amounts of "supply driven" and "demand driven" planning, partially depending on the industry)
 * Visual notification of issues in the plan, like not enough supply of a particular resource specification at any point
 
+We also need to clean up the styling, better user-defined graphics will be created, etc.
 
 Some notes on the planning user experience (UX).  This UX is tailored specifically for CFN, and will continue to be more tailored through iterations of using it.  It should be reasonably applicable for other supply chain networks with a regular set of production stages.  It will need to be somewhat, or even completely, different for other kinds of networks.  The create-from-recipe logic will be very similar for other kinds of networks, but not exactly the same.  With enough experience, this can become more generalized and modular.
 
