@@ -39,7 +39,11 @@ Requests will be from the designers who make up the purchasing cooperative in th
 
 ## Planning
 
+### Plan List
+
 A network can have more than one plan defined, which appear on a list.  CFN will usually have one plan per season, but could in the future have more if they run a later sequence of production in the year.  The list gives the ability to add a new plan, or edit or delete an existing plan.
+
+### Planning Page
 
 A plan starts from the offers and requests, which are displayed initially.  Offers can be considered the potential inputs to a plan, requests are the potential plan outputs from the network supply chain.
 ![cfn-plan-before](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/96195a2a-7232-45fe-95a9-de26166a9cce)
@@ -50,15 +54,18 @@ The recipes are applied to the requests to be satisfied, to create the initial s
 
 (At the current stage of development, the recipes are in a data file, as the recipe add/edit/delete feature is not complete.)
 ![cfn-plan-left](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/d7797168-fa05-4e79-ac9b-10e17cd1e4a0)
+Scrolling to the right....
 ![cfn-plan-right](https://github.com/Carbon-Farm-Network/app-carbon-farm-network/assets/3776081/2e781357-d7c3-416c-9d27-51c6cf426440)
 
-The recipes (earlier called bills of materials and routings) are used to create this plan, using algorithms that have developed over the decades since computers were first used in planning for manufacturing and supply chains - actually, one of the first uses for computers that couldn't be practically done manually.  In this case, the algorithm is "demand driven", meaning the recipes are applied backwards from the "independent demand" on the Satisfy Requests column.  Briefly, the inputs for each column are used to search for the next column of recipes, by matching the input resource specifications to recipe outputs.  This continues recursively until no more recipes are found.  The quantities and formulas in the recipes are used to calculate the sets of inputs and outputs in each column.  If only one agent is offering a resource specification, it is included in the input or output.  If there is an "exchange recipe" defined, and a matching offer can be found, the cost is calculated and included in the plan.
+The recipes (earlier called bills of materials and routings) are used to create this plan, using algorithms that have developed over the decades since computers were first used in planning for manufacturing and supply chains - actually, one of the first uses for computers that couldn't be practically done manually.  In this case, the algorithm is "demand driven", meaning the recipes are applied backwards from the "independent demand" on the Satisfy Requests column.  
+
+Briefly, the inputs for each column are used to search for the next column of recipes, by matching the input resource specifications to recipe outputs.  This continues recursively until no more recipes are found.  The quantities and formulas in the recipes are used to calculate the sets of inputs and outputs in each column.  If only one agent is offering a resource specification, it is included in the input or output.  If there is an "exchange recipe" defined, and a matching offer can be found, the cost is calculated and included in the plan.
 
 Once the initial plan is displayed, the user can make adjustments to the Satisfy Requests column (add/edit/delete), and the adjustments will ripple backwards, using the same recipes and algorithms.
 
 Once the initial plan is saved, further adjustments (add/edit/delete of any input or output) can be made to tweak the plan.  This is frequently the case for CFN, and it take some weeks to finalize the season's plan.  The development team will want to work closely with the CFN to iterate the planning software (and then the rest of the software) during the season.
 
-Some further feature additions we know about include:
+Further feature additions we know about include:
 * Some "supply driven" logic to apply the offers to the plan, especially for situations where the CFN might want to purchase more fiber from farms to keep as inventory for other opportunities (different networks use different amounts of "supply driven" and "demand driven" planning, partially depending on the industry)
 * Visual notification of issues in the plan, like not enough supply of a particular resource specification at any point
 
